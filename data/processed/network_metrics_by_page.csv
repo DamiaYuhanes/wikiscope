@@ -1,0 +1,4 @@
+page_title,nodes_editors,edges_transitions,density,avg_degree,largest_component_size,largest_component_ratio,top_editor_by_degree_centrality,top_degree_centrality
+Digital sociology,49,57,0.024235,2.3265,49,1.0,Rebeccab.2,0.0833
+Social network analysis,64,83,0.020585,2.5938,64,1.0,Citation bot,0.254
+Wikipedia,54,77,0.026904,2.8519,54,1.0,Lemondoge,0.2264
